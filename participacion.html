@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Participación — ReUsa Mexicali</title>
+    <meta name="description" content="Reporta tiraderos y participa en la encuesta de hábitos ambientales.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <header class="main-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">🌱 ReUsa</a>
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="problematica.html" class="nav-link">Problemática</a></li>
+                    <li><a href="soluciones.html" class="nav-link">Soluciones</a></li>
+                    <li><a href="segunda-vida.html" class="nav-link">Segunda vida</a></li>
+                    <li><a href="equipo.html" class="nav-link">Equipo</a></li>
+                    <li><a href="participacion.html" class="nav-link active">Participación</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Menú móvil">☰</button>
+        </div>
+    </header>
+
+    <section class="hero-section hero-compact">
+        <div class="overlay"></div>
+        <div class="content">
+            <div class="hero-badge">Ciudadanía activa</div>
+            <h1>Participación</h1>
+            <p>Reporta acumulación irregular y comparte tus hábitos. Los datos se almacenan de forma demostrativa en tu navegador.</p>
+        </div>
+    </section>
+
+    <section class="participation-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Reporte</span>
+                <h2>Reportar contaminación o tiradero</h2>
+                <div class="section-divider"></div>
+            </div>
+            <form class="form-card" data-validate>
+                <div class="form-group">
+                    <label for="colonia">Colonia o zona *</label>
+                    <select id="colonia" required>
+                        <option value="">Selecciona…</option>
+                        <option>Los Álamos</option>
+                        <option>Jardines del Valle</option>
+                        <option>Centro Histórico</option>
+                        <option>Los Pinos</option>
+                        <option>Otra</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="type">Tipo de problema *</label>
+                    <select id="type" required>
+                        <option value="">Selecciona…</option>
+                        <option>Muebles / residuos voluminosos abandonados</option>
+                        <option>Basurero clandestino</option>
+                        <option>Residuos en dren o canal</option>
+                        <option>Otro</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="desc">Descripción breve *</label>
+                    <textarea id="desc" required placeholder="Ubicación aproximada y qué observaste…"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo (opcional, para seguimiento)</label>
+                    <input type="email" id="email" placeholder="tu@correo.com">
+                </div>
+                <button type="submit" class="btn-primary">Enviar reporte</button>
+            </form>
+
+            <div class="section-header" style="margin-top:4rem">
+                <span class="eyebrow">Encuesta</span>
+                <h2>Hábitos y conciencia ambiental</h2>
+                <div class="section-divider"></div>
+            </div>
+            <form class="form-card" data-validate style="max-width:720px">
+                <div class="survey-question">
+                    <h4>1. ¿Separas residuos en casa?</h4>
+                    <div class="survey-options">
+                        <label><input type="radio" name="q1" value="si" required> Sí, de forma habitual</label>
+                        <label><input type="radio" name="q1" value="a-veces"> A veces</label>
+                        <label><input type="radio" name="q1" value="no"> No</label>
+                    </div>
+                </div>
+                <div class="survey-question">
+                    <h4>2. ¿Sabías que existe el Operativo Mueble Viejo o el punto El Paraíso?</h4>
+                    <div class="survey-options">
+                        <label><input type="radio" name="q2" value="si" required> Sí</label>
+                        <label><input type="radio" name="q2" value="parcial"> Solo de uno de los dos</label>
+                        <label><input type="radio" name="q2" value="no"> No</label>
+                    </div>
+                </div>
+                <div class="survey-question">
+                    <h4>3. ¿Donarías o aceptarías un mueble de segunda mano en buen estado?</h4>
+                    <div class="survey-options">
+                        <label><input type="radio" name="q3" value="si" required> Sí</label>
+                        <label><input type="radio" name="q3" value="depende"> Depende del estado</label>
+                        <label><input type="radio" name="q3" value="no"> No</label>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Enviar encuesta</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div>
+                <strong>🌱 ReUsa Mexicali</strong>
+                <p>Proyecto estudiantil de acción ambiental.</p>
+            </div>
+            <div>
+                <strong>Navegación</strong>
+                <p><a href="privacidad.html">Aviso de privacidad</a></p>
+                <p><a href="segunda-vida.html">Segunda vida</a></p>
+            </div>
+            <div>
+                <strong>Contacto</strong>
+                <p>reusa.mexicali@cecyte.edu.mx</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ReUsa Mexicali — CECyTE Xochimilco.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
